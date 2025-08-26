@@ -1,0 +1,261 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"navigationStyle": "custom" // 隐藏
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationStyle": "custom" // 隐藏
+			}
+		},
+		{
+			"path": "pages/index/search",
+			"style": {
+				"navigationBarTitleText": "搜索"
+			}
+		},
+		{
+			"path": "pages/index/shop-detail",
+			"style": {
+				"navigationBarTitleText": "月嫂详情页"
+			}
+		},
+		{
+			"path": "pages/mine/mine",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationStyle": "custom" // 隐藏
+			}
+		},
+		{
+			"path": "pages/agreement",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/mine/order/order",
+			"style": {
+				"navigationBarTitleText": "订单"
+				// "navigationStyle": "custom" // 隐藏
+			}
+		},
+		{
+			"path": "pages/mine/order/order-details",
+			"style": {
+				"navigationBarTitleText": "订单详情",
+				"navigationStyle": "custom" // 隐藏
+			}
+		},
+		{
+			"path": "pages/mine/message/message",
+			"style": {
+				"navigationBarTitleText": "消息中心"
+			}
+		},
+		{
+			"path": "pages/shopping/shopping",
+			"style": {
+				"navigationBarTitleText": "商城",
+				"navigationStyle": "custom" // 隐藏
+			}
+		},
+		{
+			"path": "pages/message/message",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom" // 隐藏
+			}
+		},
+		{
+			"path": "pages/message/detail",
+			"style": {
+				"navigationBarTitleText": "公告详情"
+			}
+		},
+		{
+			"path": "pages/shopping/list",
+			"style": {
+				"navigationBarTitleText": "分类"
+			}
+		},
+		{
+			"path": "pages/shopping/detail",
+			"style": {
+				"navigationBarTitleText": "商品详情"
+			}
+		},
+		{
+			"path": "pages/shopping/paySuccess",
+			"style": {
+				"navigationBarTitleText": "支付成功"
+			}
+		},
+		{
+			"path": "pages/mine/set",
+			"style": {
+				"navigationBarTitleText": "设置"
+			}
+		},
+		{
+			"path": "pages/mine/userinfo",
+			"style": {
+				"navigationBarTitleText": "修改"
+			}
+		},
+		{
+			"path": "pages/mine/coll/coll",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/mine/enter",
+			"style": {
+				"navigationBarTitleText": "月嫂入驻"
+			}
+		},
+		{
+			"path": "pages/mine/feedback",
+			"style": {
+				"navigationBarTitleText": "建议反馈"
+			}
+		},
+		{
+			"path": "pages/serve/resume",
+			"style": {
+				"navigationBarTitleText": "简历服务"
+			}
+		},
+		{
+			"path": "pages/serve/paySuccess",
+			"style": {
+				"navigationBarTitleText": "支付成功"
+			}
+		},
+		{
+			"path": "pages/serve/shot",
+			"style": {
+				"navigationBarTitleText": "上门实拍"
+			}
+		},
+		{
+			"path": "pages/serve/videoPlay",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/serve/add",
+			"style": {
+				"navigationBarTitleText": "发布实拍"
+			}
+		},
+		{
+			"path": "pages/serve/buy",
+			"style": {
+				"navigationBarTitleText": "购买内存"
+			}
+		},
+		{
+			"path": "pages/serve/myRelease",
+			"style": {
+				"navigationBarTitleText": "我的发布"
+			}
+		},
+		{
+			"path": "pages/serve/wallet/wallet",
+			"style": {
+				"navigationBarTitleText": "钱包明细"
+			}
+		},
+		{
+			"path": "pages/serve/wallet/distribution",
+			"style": {
+				"navigationBarTitleText": "我的分销",
+				"navigationStyle": "custom" // 隐藏
+			}
+		},
+		{
+			"path": "pages/serve/wallet/withdraw",
+			"style": {
+				"navigationBarTitleText": "提现"
+			}
+		},
+		{
+			"path": "pages/serve/uploading",
+			"style": {
+				"navigationBarTitleText": "上传信息"
+			}
+		},
+		{
+			"path": "pages/serve/upload_recommend",
+			"style": {
+				"navigationBarTitleText": "客户推荐"
+			}
+		},
+		{
+			"path": "pages/serve/upload_calendar",
+			"style": {
+				"navigationBarTitleText": "服务档期"
+			}
+		},
+		{
+			"path": "pages/index/shop-data",
+			"style": {
+				"navigationBarTitleText": "月嫂资料库"
+			}
+		}
+
+	],
+
+	"tabBar": {
+		// "custom": true,
+		"color": "#AAAAAA",
+		"selectedColor": "#FF5D5D",
+		"borderStyle": "black",
+		"backgroundColor": "#FFF",
+		"list": [
+
+			{
+				"iconPath": "/static/tabBar/1.png",
+				"selectedIconPath": "/static/tabBar/1-i.png",
+				"pagePath": "pages/index/index",
+				"text": "首页"
+			},
+			{
+				"iconPath": "/static/tabBar/2.png",
+				"selectedIconPath": "/static/tabBar/2-i.png",
+				"pagePath": "pages/message/message",
+				"text": "消息"
+			},
+			{
+				"iconPath": "/static/tabBar/3.png",
+				"selectedIconPath": "/static/tabBar/3-i.png",
+				"pagePath": "pages/shopping/shopping",
+				"text": "商城"
+			},
+			{
+				"iconPath": "/static/tabBar/4.png",
+				"selectedIconPath": "/static/tabBar/4-i.png",
+				"pagePath": "pages/mine/mine",
+				"text": "我的"
+			}
+		]
+	},
+
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#FFF",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

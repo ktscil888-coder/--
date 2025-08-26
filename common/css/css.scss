@@ -1,0 +1,309 @@
+/*每个页面公共css */
+// * {
+// 	margin: 0;
+// 	padding: 0;
+// }
+
+/* 基础标签样式 - 小程序中必需的样式 */
+image,
+video {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+
+image {
+	will-change: transform;
+}
+
+input,
+textarea {
+	outline: 0;
+	flex: 1;
+}
+
+input {
+	height: 100%;
+}
+
+label {
+	display: block;
+}
+
+/* 类选择器备用方案 */
+.common-image,
+.common-video {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+
+.common-image {
+	will-change: transform;
+}
+
+.common-input,
+.common-textarea {
+	outline: 0;
+	flex: 1;
+}
+
+.common-input {
+	height: 100%;
+}
+
+.common-label {
+	display: block;
+}
+
+/* 自定义 */
+/* 内容溢出 */
+.oh {
+	overflow: hidden;
+}
+
+/* 盒子状态 */
+.dn {
+	display: none;
+}
+
+/* 行内弹 */
+.dif {
+	display: inline-flex;
+}
+
+/* 弹性盒模型 */
+.df {
+	display: flex;
+}
+
+.jcsa {
+	justify-content: space-around;
+}
+
+.jcsb {
+	justify-content: space-between;
+}
+
+.jcc {
+	justify-content: center;
+}
+
+.jcl {
+	justify-content: flex-start;
+}
+
+.jcr {
+	justify-content: flex-end;
+}
+
+.aic {
+	align-items: center;
+}
+
+.aib {
+	align-items: baseline;
+}
+
+// 底部对齐
+.aie {
+	align-items: flex-end;
+}
+.ais {
+	align-items: flex-start;
+}
+
+.fdc {
+	flex-direction: column;
+}
+.fdr {
+	flex-direction: row;
+}
+
+
+.fww {
+	flex-wrap: wrap;
+}
+
+.f1 {
+	flex: 1;
+}
+
+/* 定位 */
+.pf {
+	position: fixed;
+}
+
+.pr {
+	position: relative;
+}
+
+.pa {
+	position: absolute;
+}
+
+.t0 {
+	top: 0;
+}
+
+.l0 {
+	left: 0;
+}
+
+.r0 {
+	right: 0;
+}
+
+.b0 {
+	bottom: 0;
+}
+
+// 去色
+.fg100p {
+	filter: grayscale(100%);
+}
+
+.op0{
+	opacity: 0;
+}
+
+.op1{
+	opacity: 1;
+}
+
+/* 段落样式 */
+/* 对齐方式 */
+.tac {
+	text-align: center;
+}
+
+.tal {
+	text-align: left;
+}
+
+.tar {
+	text-align: right;
+}
+
+.taj {
+	text-align-last: justify;
+}
+
+.ti {
+	text-indent: 60rpx;
+}
+
+.ti2 {
+	text-indent: 2em;
+}
+
+// 贯穿线
+.tdl {
+	text-decoration: line-through;
+}
+
+// 下划线
+.tbu {
+	text-decoration: underline;
+}
+
+/* 单行溢出隐藏显示... */
+.thd {
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+/* 多行溢出隐藏显示... */
+.t2hd {
+	overflow: hidden;
+	text-overflow: -o-ellipsis-lastline;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	/* 控制行数 */
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+.t3hd {
+	overflow: hidden;
+	text-overflow: -o-ellipsis-lastline;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	/* 控制行数 */
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+.t4hd {
+	overflow: hidden;
+	text-overflow: -o-ellipsis-lastline;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	/* 控制行数 */
+	-webkit-line-clamp: 4;
+	-webkit-box-orient: vertical;
+}
+
+/* 元素不换行 */
+.wsn {
+	white-space: nowrap;
+}
+
+.fi {
+	font-style: italic;
+}
+
+/* 文字样式 */
+/* 颜色 */
+.cw {
+	color: white;
+}
+
+.c666 {
+	color: #666;
+}
+
+.c999 {
+	color: #999;
+}
+
+/* 背景 */
+.bw {
+	background-color: white;
+}
+
+.bd1d {
+	border: 1rpx dashed;
+}
+
+
+// 底部填充+200rpx
+.bottom_fill {
+	padding-bottom: 150rpx;
+	padding-bottom: calc(150rpx  + constant(safe-area-inset-bottom));
+	padding-bottom: calc(150rpx + env(safe-area-inset-bottom));
+}
+
+// 底部填充+50rpx
+.pages_bottom_fill {
+	padding-bottom: 50rpx;
+	// padding-bottom: constant(safe-area-inset-bottom);
+	padding-bottom:calc(50rpx  + constant(safe-area-inset-bottom));
+	padding-bottom: calc(50rpx + env(safe-area-inset-bottom));
+}
+
+// 底部填充
+.fill {
+	padding-bottom: 0rpx;
+	// padding-bottom: constant(safe-area-inset-bottom);
+	padding-bottom: calc(0rpx + constant(safe-area-inset-bottom));
+	padding-bottom: calc(0rpx + env(safe-area-inset-bottom));
+	
+}
+
+.no_show{
+	display: none;
+}
